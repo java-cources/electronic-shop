@@ -1,0 +1,33 @@
+
+
+.product {
+    background-color: #d1e7dc;
+    padding: 24px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 12px;
+    text-align: center;
+    border-radius: 12px;
+}
+
+.product__title {
+    color: #0059e6;
+    font-size: 24px;
+}
+
+.product__description {
+    font-size: 16px;
+}
+
+.product__price {
+    color: #1a8754;
+    font-weight: bold;
+}
+
+.product__button {
+    color: white;
+    background-color: #1a8754;
+    border-radius: 4px;
+    border: none;
+}

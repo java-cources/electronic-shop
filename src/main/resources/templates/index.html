@@ -1,15 +1,31 @@
 <!doctype html>
-<html lang="ru">
+<html lang="ru" xmlns:th="http://www.thymeleaf.org">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport"
           content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <link rel="stylesheet" href="/bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="/main-page.css">
     <title>electronic-shop</title>
 </head>
 <body>
-    <div>
+    <div class="container">
+        <div class="flex-row d-flex justify-content-center">
+            <h1 class="text-center py-4">Electronic shop items</h1>
+        </div>
 
+        <div class="row row-cols-3 g-4">
+            <div th:each="product: ${products}" class="col">
+                <div class="product">
+                    <h1 class="product__title" th:text="${product.getName()}"></h1>
+                    <div class="product__description" th:text="${product.getDescription()}"></div>
+                    <div class="product__price" th:text="${product.getPrice()}"></div>
+
+                    <button class="product__button">DETAILS</button>
+                </div>
+            </div>
+        </div>
     </div>
 </body>
 </html>
